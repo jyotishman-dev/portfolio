@@ -28,6 +28,11 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  icons: {
+    icon: "/icon.svg",
+    shortcut: "/icon.svg",
+    apple: "/profile.png",
+  },
   openGraph: {
     title: "Jyotishman Pathak · Full Stack & AI Engineer",
     description:
