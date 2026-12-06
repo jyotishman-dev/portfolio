@@ -38,9 +38,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
+        url: "/profile.png",
         alt: "Jyotishman Pathak Portfolio Preview",
       },
     ],
@@ -51,7 +49,7 @@ export const metadata: Metadata = {
     description:
       "Building real-time systems, autonomous AI agents, and shipping end-to-end products.",
     creator: "@jyotishman__dev",
-    images: ["/og-image.png"],
+    images: ["/profile.png"],
   },
 };
 
