@@ -53,10 +53,7 @@ export const profile = {
     sub: "Harkirat Singh's cohort · Remote",
     blurb: "An intensive, project-based bootcamp covering the MERN stack from fundamentals to production. Built and shipped multiple full-stack applications through weekly assignments and hands-on challenges.",
     period: "June 2026 – Present",
-    shipped: [
-      { label: "Trading app · Full-stack project", href: "https://github.com/jyotishman-dev/trading-app" },
-      { label: "Codeforces clone · Backend + WebSockets", href: "https://github.com/jyotishman-dev/codeforces-clone" },
-    ],
+    shipped: [] as { label: string; href: string }[],
   },
   projects: [
     { name: "Centralized Exchange", stack: "TypeScript · Bun · Redis", img: "/projects/cex.png", href: "https://github.com/jyotishman-dev/cex" },
@@ -78,18 +75,18 @@ export const profile = {
     repo: "https://github.com/jyotishman-dev/screensy",
   },
   blogs: {
-    href: "https://medium.com/@jyotishman.pathak", // Update this with your actual Medium/Hashnode link
+    href: "https://medium.com/@jyotishmanpathak.work",
     blurb: "I write about distributed systems, deploying to real servers, and building in public.",
     posts: [
-      { 
-        title: "Thinking About Distributed Systems While Riding the Metro", 
-        img: "https://cdn-images-1.medium.com/max/1024/1*7GHrViK6fjYxWyVpDTQLXA.jpeg", 
-        href: "https://medium.com/@jyotishman.pathak/distributed-systems-metro-ride" // Update with actual link
+      {
+        title: "I Built a Solana Prediction Market From Scratch — Here’s How the Money Really Works",
+        img: "https://miro.medium.com/v2/resize:fill:320:214/1*ViyHd3J75Z4m2j4zD-_xGg.avif",
+        href: "https://medium.com/@jyotishmanpathak.work/i-built-a-solana-prediction-market-from-scratch-heres-how-the-money-really-works-354e967d13b4"
       },
-      { 
-        title: "Deploying Apps on VMs / EC2s: A Practical Guide", 
-        img: "https://cdn-images-1.medium.com/max/1024/1*FPW5ozx34jnKWTqaVc0omg.png", 
-        href: "https://medium.com/@jyotishman.pathak/deploying-apps-on-vms-ec2s" // Update with actual link
+      {
+        title: "Giving AI a “License to Act”: How I Built an Autonomous SRE War-Room with TrueForge & Qodo",
+        img: "https://miro.medium.com/v2/resize:fill:320:214/1*THV7p094ki2cNLhx6nAqcQ.png",
+        href: "https://medium.com/@jyotishmanpathak.work/giving-ai-a-license-to-act-how-i-built-an-autonomous-sre-war-room-with-trueforge-qodo-e62e329a6452"
       },
     ],
   },
@@ -109,8 +106,8 @@ export const profile = {
   
   ],
   contact: { 
-    email: "mailto:jyotishman.pathak@example.com", // 👈 Bro, yahan apna actual email daal dena
-    linkedin: "https://www.linkedin.com/in/jyotishman-pathak/", // 👈 Apna actual LinkedIn URL daal dena
+    email: "mailto:jyotishmanpathak.work@gmail.com",
+    linkedin: "https://www.linkedin.com/in/jyotishmanpathak",
     x: X 
   },
 };

@@ -152,22 +152,26 @@ export default function Home() {
             </div>
           </div>
           <p className="mt-4 text-xs sm:text-sm leading-relaxed text-[var(--muted)]">{p.cohort.blurb}</p>
-          <p className="mt-4 text-[10px] font-medium uppercase tracking-wider text-[var(--subtle)]">SHIPPED HERE</p>
-          <ul className="mt-2 flex flex-wrap gap-1.5">
-            {p.cohort.shipped.map((s) => (
-              <li key={s.label}>
-                <a
-                  href={s.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 rounded-lg bg-[var(--pill)] px-2.5 py-1 text-xs text-[var(--text)] transition-opacity hover:opacity-80"
-                >
-                  {s.label}
-                  <ArrowUpRight className="h-3 w-3 text-[var(--subtle)]" />
-                </a>
-              </li>
-            ))}
-          </ul>
+          {p.cohort.shipped.length > 0 && (
+            <>
+              <p className="mt-4 text-[10px] font-medium uppercase tracking-wider text-[var(--subtle)]">SHIPPED HERE</p>
+              <ul className="mt-2 flex flex-wrap gap-1.5">
+                {p.cohort.shipped.map((s) => (
+                  <li key={s.label}>
+                    <a
+                      href={s.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 rounded-lg bg-[var(--pill)] px-2.5 py-1 text-xs text-[var(--text)] transition-opacity hover:opacity-80"
+                    >
+                      {s.label}
+                      <ArrowUpRight className="h-3 w-3 text-[var(--subtle)]" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
         </div>
         <p className="mt-4 pt-2 text-xs text-[var(--subtle)] flex items-center gap-1.5">
           <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
@@ -298,7 +302,7 @@ export default function Home() {
             Follow
           </a>
         </div>
-        <TweetCarousel tweets={p.tweets} avatar={p.avatar} name={p.name} handle="@Amitesh48256" />
+        <TweetCarousel tweets={p.tweets} avatar={p.avatar} name={p.name} handle="@jyotishman__dev" />
       </Card>
 
       {/* 11. Contact Row (Full width - 3 cols) */}
