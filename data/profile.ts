@@ -62,7 +62,7 @@ export const profile = {
     { name: "AI Agent CLI", stack: "TypeScript · Bun · OpenAI API", img: gh("ai-agent-cli"), href: "https://github.com/jyotishman-dev/ai-agent-cli" },
     { name: "Screensy", stack: "TypeScript · Next.js · Canvas API", img: "/projects/screensy.png", href: "https://github.com/jyotishman-dev/screensy" },
     { name: "tui-typer", stack: "TypeScript · React · Ink", img: gh("tui-typer"), href: "https://github.com/jyotishman-dev/tui-typer" },
-    { name: "SketchSprint", stack: "TypeScript · WebSockets · Canvas API", img: "/projects/sketchsprint.png", href: "https://github.com/jyotishman-dev/sketchsprint" },
+    { name: "SketchSprint", stack: "Next.js · TypeScript · Raw WebSockets", img: gh("SketchSprint"), href: "https://github.com/jyotishman-dev/SketchSprint" },
     { name: "CanvasDraft", stack: "TypeScript · Next.js · Canvas API", img: "/projects/canvasdraft.png", href: "https://github.com/jyotishman-dev/canvasdraft" },
     { name: "Sphere Events", stack: "Next.js · Tailwind CSS · Motion", img: "/projects/sphere-landing.png", href: "https://github.com/jyotishman-dev/sphere-landing" },
   ],
